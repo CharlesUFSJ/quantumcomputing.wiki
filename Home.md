@@ -1,6 +1,0 @@
-# The Quantum Bit
-
-Quantum Computing represents a paradigm shift in our way of solving computational problems. Unlike classical computers, that store information as bits (that can be either 0 or 1), quantum computers store information as **qubits** (quantum bits), that can be 0 or 1, but also can be at any _superposition_ of these two states. Essentially, a qubit can be 0 and 1 _at the same time_. Imagine a light bulb that can be on and off at the same time, or a magnetic field that points upwards and downwards at the same time... or a cat that can be dead and alive at the same time. This is the nature of a qubit. It sounds weird and astounding, because it is in fact weird and astounding. Quantum computing explores the phenomena of Quantum Mechanics, which occur at the subatomic scale, where Nature acts in mysterious ways. In order to capture the weirdness of these phenomena, the mathematical language comes to our aid. We know that math can be weird too. And fascinating. No other language could accurately describe the mind-blowing things that happen in the world of Quantum Mechanics.
-
-A classical bit can be represented by a number. It can be either 0 or 1. However, the possible states of a qubit must be represented by **vectors**.
-
